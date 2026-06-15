@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  nginx:
+  - apiVersion: v2
+    appVersion: 1.27.0
+    created: "2026-06-15T09:57:39.4857822+03:00"
+    description: A Helm chart for deploying Nginx to Kubernetes
+    digest: f53b118c61f82b6f1b35eff7a50d99e4624504ff34587092e97a9b90d5cbd183
+    name: nginx
+    type: application
+    urls:
+    - https://yhodaf-maker.github.io/helm-charts/nginx-0.1.1.tgz
+    version: 0.1.1
+generated: "2026-06-15T09:57:39.4852443+03:00"
